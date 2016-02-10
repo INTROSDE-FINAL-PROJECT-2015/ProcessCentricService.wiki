@@ -335,18 +335,8 @@ Response body:
 
 **POST /internal/people/{idPerson}/goals**
 
+Creates a new Goal (implemented but not used)
+
 + **Success:** 200
 + **Error:** 500/400
 
-Request body:
-
-```json
-
-````
-
-Response body:
-
-```json
-
-
-```
