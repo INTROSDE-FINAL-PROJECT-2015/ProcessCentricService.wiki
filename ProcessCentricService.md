@@ -317,15 +317,19 @@ in case the goal is not met a quotation is returned.
 Request body:
 
 ```json
-
-
+  {
+    "measureValue": "55"
+  }
 ````
 
 Response body:
 
 ```json
-
-
+  {
+    "reached": "T",
+    "author": "Luminol",
+    "content": "https://soundcloud.com/steven-wilson/luminol"
+  }
 ```
 
 
